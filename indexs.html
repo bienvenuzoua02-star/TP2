@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDo Team Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>ToDo Team Project</h1>
+    <button type="button" id="theme">Mode sombre</button>
+    <form id="form" novalidate>
+      <input type="text" id="saisie" placeholder="Nouvelle tâche..." aria-label="Nouvelle tâche" maxlength="100">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="erreur" role="alert"></p>
+    <p id="compteur" aria-live="polite"></p>
+    <ul id="liste"></ul>
+  </main>
+  <script src="scripts.js"></script>
+</body>
+</html>

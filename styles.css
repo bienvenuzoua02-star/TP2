@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; padding: 16px; background: #eef2f7; color: #1f2937; }
+.app { max-width: 520px; margin: 32px auto; padding: 24px; background: #fff; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+h1 { text-align: center; font-size: 1.5rem; }
+form { display: flex; gap: 8px; }
+input[type="text"] { flex: 1; min-width: 0; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+button { padding: 10px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
+#erreur { color: #dc2626; min-height: 1.2em; margin: 8px 0; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e2e8f0; }
+li span { flex: 1; overflow-wrap: anywhere; }
+li.terminee span { text-decoration: line-through; opacity: .55; }
+.supprimer { background: #dc2626; }
+@media (max-width: 480px) {
+  .app { margin: 0 auto; padding: 16px; }
+  form { flex-direction: column; }
+}
+
+/* Retours de la Sprint Review */
+#theme { display: block; margin: 0 0 16px auto; background: #475569; }
+#compteur { font-size: .9rem; opacity: .75; }
+body.sombre { background: #0f172a; color: #e2e8f0; }
+body.sombre .app { background: #1e293b; }
+body.sombre input[type="text"] { background: #0f172a; color: #e2e8f0; border-color: #475569; }
+body.sombre li { border-color: #334155; }
+body.sombre #erreur { color: #fca5a5; }
+@media (max-width: 480px) {
+  button { min-height: 44px; }
+  li { flex-wrap: wrap; }
+}
