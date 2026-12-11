@@ -1,27 +1,39 @@
-# ToDo Team Project - TP 3 : Sprint Review Agile
+# ToDo Team Project
 
-Application de gestion de tâches en HTML, CSS et JavaScript.
+Mini application **To-Do List** réalisée en équipe dans le cadre du TP2
+(DAWM — Outils et méthodes de développement).
 
 ## Fonctionnalités
-- Ajouter une tâche (avec validation)
-- Supprimer une tâche
+
+- Ajouter une tâche
 - Marquer une tâche comme terminée
-- Compteur de tâches
-- Mode sombre
-- Affichage adapté au mobile
-- Sauvegarde dans le navigateur (localStorage)
+- Supprimer une tâche
+- Persistance des données dans le navigateur (`localStorage`)
 
-## Lancer le projet
-Ouvrir `index.html` dans un navigateur.
+## Structure du projet
 
-## Équipe
-| Étudiant | Nom | Rôle |
-|---|---|---|
-| A | à compléter | Scrum Master (HTML) |
-| B | à compléter | Front-End (CSS) |
-| C | à compléter | JavaScript |
+```
+todo-team-project/
+├── index.html   # Structure de la page (titre, formulaire, liste)
+├── style.css    # Mise en page, couleurs, responsive
+├── script.js    # Logique : ajout, suppression, coche, sauvegarde
+└── README.md    # Ce fichier
+```
 
-## Documents
-- [Sprint Review](docs/sprint-review.md)
-- [Backlog et tableau Trello](docs/backlog.md)
-- [Questions de réflexion](docs/reflexion.md)
+## Organisation de l'équipe
+
+| Étudiant | Rôle        |
+|----------|-------------|
+| A        | HTML        |
+| B        | CSS         |
+| C        | JavaScript  |
+
+## Comment lancer le projet
+
+Aucun serveur n'est nécessaire. Ouvrir `index.html` dans un navigateur,
+ou bien utiliser l'extension **Live Server** de VS Code.
+
+## Workflow Git utilisé
+
+- Branches par fonctionnalité : `feature/html`, `feature/css`, `feature/javascript`
+- Pull Requests + Code Review avant fusion dans `main`
